@@ -1,0 +1,45 @@
+package assignment2;
+
+public class Main {
+    public static void main(String[] args) {
+        Drawable circle = new Circle(5);
+        Drawable rectangle = new Rectangle(4, 6);
+
+        circle.draw();
+        rectangle.draw();
+    }
+}
+
+interface Drawable {
+    void draw();
+}
+
+class Circle implements Drawable {
+    private int radius;
+
+    Circle(int radius) {
+        this.radius = radius;
+    }
+
+    @Override
+    public void draw() {
+        System.out.println("Drawing a Circle with radius: " + radius);
+    }
+}
+
+class Rectangle implements Drawable {
+    private int width, height;
+
+    Rectangle(int width, int height) {
+        this.width = width;
+        this.height = height;
+    }
+
+    @Override
+    public void draw() {
+        System.out.println("Drawing a Rectangle of width " + width + " and height " + height);
+        System.out.println("Indhu");
+        System.out.println("2117240070117");
+    }
+  
+}
